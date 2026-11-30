@@ -353,6 +353,11 @@
 > A release's SHA is the first commit's SHA listed in its section.
 
 ## Unreleased
+- `056dde65bb16619e680a7dd13d52893b39af97cb` [fix(cdc): report schema change outcomes in logs (#28027)](https://github.com/risingwavelabs/risingwave/pull/28027)
+- `efe40c2ae43ed825835597767e70749a973ea90c` [fix(optimizer): restrict group key simplification to batch plans (#27888)](https://github.com/risingwavelabs/risingwave/pull/27888)
+- `7a92b4ab030bccd0b53d9b7a19c3829b6fd117d1` [ci: remove unused AWS secret from local S3 tests (#28116)](https://github.com/risingwavelabs/risingwave/pull/28116)
+- `f90b6eae91baf04ff17680d2304f74bd60573ec6` [fix(cdc): preserve defaults for missing columns in buffered events (#28028)](https://github.com/risingwavelabs/risingwave/pull/28028)
+- `f8887c909677281ed9953448e3de45316b379a17` [fix(meta): order subscription snapshots with per-part markers (#28014)](https://github.com/risingwavelabs/risingwave/pull/28014)
 
 ## nightly-20261129
 [compare changes with previous nightly build](https://github.com/risingwavelabs/risingwave/compare/b32aeef1456e95eb244e118223eed8c2d57c97dc...151572e007774f1bb1e06dcf4ebe78a6b0f8caf0)
