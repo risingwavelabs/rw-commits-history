@@ -354,6 +354,17 @@
 > A release's SHA is the first commit's SHA listed in its section.
 
 ## Unreleased
+- `3612267cfebf53994fff3bbab15d153831ebcec4` [perf(stream): visit only the MATCH_RECOGNIZE partitions a watermark can change (#27210)](https://github.com/risingwavelabs/risingwave/pull/27210)
+- `7a97ff6e46bfdfac8cae78e9debca215e934c0a2` [chore(deps): update jiff from 0.2.35 to 0.2.46 (#28199)](https://github.com/risingwavelabs/risingwave/pull/28199)
+- `a5e11642c8e24e73f1cdfec95b320d08e07d764a` [fix(dev-tools): make cargo dylint and cargo hakari work again (#28205)](https://github.com/risingwavelabs/risingwave/pull/28205)
+- `8573cb8c031de6db6d989c215f41d3b62914dd4b` [fix(meta): register heartbeats before publishing compaction assignments (#27745)](https://github.com/risingwavelabs/risingwave/pull/27745)
+- `32611bb10193a9916e612bcb71accd7d8a15f460` [chore: bump main branch version to 3.3.0-alpha (#28204)](https://github.com/risingwavelabs/risingwave/pull/28204)
+- `7af76d337dd7ce25a3f4e13d80419bbc22bc56d4` [feat(risedev): support Docker-backed Cassandra sink tests (#27023)](https://github.com/risingwavelabs/risingwave/pull/27023)
+- `a4f26e13d9c906c22307a648acc95e69b4abaf60` [feat(stream): support per-job exchange permit configuration (#27942)](https://github.com/risingwavelabs/risingwave/pull/27942)
+- `2a2520d31ea915cdbdda68c63b68606011dc1e64` [feat(sql): expose _rw_vnode as a hidden system column (#28001)](https://github.com/risingwavelabs/risingwave/pull/28001)
+- `2e1399a8ec58cb4bb192c7fc056a8e85fb08f44d` [feat(sql): add licensed rw_warmup function (#28039)](https://github.com/risingwavelabs/risingwave/pull/28039)
+- `55b97ed50b61394df076806c1dc80b948556a260` [feat(meta): remove manual subscription requirement for cross-database MVs (#27195)](https://github.com/risingwavelabs/risingwave/pull/27195)
+- `20c8c5fae9cd93077ff0705566f76ad2b3a60748` [refactor(batch): retire barrier reads (#27349)](https://github.com/risingwavelabs/risingwave/pull/27349)
 - `f17dbbbbade188d4e5a90a77ca704a4b003b2915` [fix(frontend): preserve snapshot scan keys through predicate pull-up (#28068)](https://github.com/risingwavelabs/risingwave/pull/28068)
 - `2eb7dc3cffd4213a8a9898692bfb399297b7b54a` [fix(pgwire): reject malformed frontend requests without panicking (#28032)](https://github.com/risingwavelabs/risingwave/pull/28032)
 
