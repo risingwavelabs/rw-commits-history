@@ -1,6 +1,7 @@
 # Nightly builds
 <details><summary>list of all night builds</summary>
 
+- `20261201` `3612267cfebf53994fff3bbab15d153831ebcec4`
 - `20261130` `056dde65bb16619e680a7dd13d52893b39af97cb`
 - `20261129` `151572e007774f1bb1e06dcf4ebe78a6b0f8caf0`
 - `20261125` `b32aeef1456e95eb244e118223eed8c2d57c97dc`
@@ -354,6 +355,10 @@
 > A release's SHA is the first commit's SHA listed in its section.
 
 ## Unreleased
+- `412e625e89301112a3cf7bfe225c0a1e085c6f6f` [fix(cdc): enforce cross-system ordering for CDC keys (#26444)](https://github.com/risingwavelabs/risingwave/pull/26444)
+
+## nightly-20261201
+[compare changes with previous nightly build](https://github.com/risingwavelabs/risingwave/compare/056dde65bb16619e680a7dd13d52893b39af97cb...3612267cfebf53994fff3bbab15d153831ebcec4)
 - `3612267cfebf53994fff3bbab15d153831ebcec4` [perf(stream): visit only the MATCH_RECOGNIZE partitions a watermark can change (#27210)](https://github.com/risingwavelabs/risingwave/pull/27210)
 - `7a97ff6e46bfdfac8cae78e9debca215e934c0a2` [chore(deps): update jiff from 0.2.35 to 0.2.46 (#28199)](https://github.com/risingwavelabs/risingwave/pull/28199)
 - `a5e11642c8e24e73f1cdfec95b320d08e07d764a` [fix(dev-tools): make cargo dylint and cargo hakari work again (#28205)](https://github.com/risingwavelabs/risingwave/pull/28205)
