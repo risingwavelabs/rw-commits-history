@@ -1,6 +1,7 @@
 # Nightly builds
 <details><summary>list of all night builds</summary>
 
+- `20261202` `d4ef4ca76783d2a85ee6d9e8d0cf672807f06c87`
 - `20261201` `3612267cfebf53994fff3bbab15d153831ebcec4`
 - `20261130` `056dde65bb16619e680a7dd13d52893b39af97cb`
 - `20261129` `151572e007774f1bb1e06dcf4ebe78a6b0f8caf0`
@@ -355,6 +356,9 @@
 > A release's SHA is the first commit's SHA listed in its section.
 
 ## Unreleased
+
+## nightly-20261202
+[compare changes with previous nightly build](https://github.com/risingwavelabs/risingwave/compare/3612267cfebf53994fff3bbab15d153831ebcec4...d4ef4ca76783d2a85ee6d9e8d0cf672807f06c87)
 - `d4ef4ca76783d2a85ee6d9e8d0cf672807f06c87` [fix(connector): fill CDC additional columns from source metadata on delete events (#27705)](https://github.com/risingwavelabs/risingwave/pull/27705)
 - `55d9ead3eaae883ffda7a9734d41b024d83c82ba` [fix(source): stop reporting successful NATS JetStream acks as failures (#27740)](https://github.com/risingwavelabs/risingwave/pull/27740)
 - `063483dd079e1c1dd171e7b602c1302d81db5823` [fix(cdc): accept `transactional` as a user option (#28223)](https://github.com/risingwavelabs/risingwave/pull/28223)
