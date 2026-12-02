@@ -355,6 +355,9 @@
 > A release's SHA is the first commit's SHA listed in its section.
 
 ## Unreleased
+- `d4ef4ca76783d2a85ee6d9e8d0cf672807f06c87` [fix(connector): fill CDC additional columns from source metadata on delete events (#27705)](https://github.com/risingwavelabs/risingwave/pull/27705)
+- `55d9ead3eaae883ffda7a9734d41b024d83c82ba` [fix(source): stop reporting successful NATS JetStream acks as failures (#27740)](https://github.com/risingwavelabs/risingwave/pull/27740)
+- `063483dd079e1c1dd171e7b602c1302d81db5823` [fix(cdc): accept `transactional` as a user option (#28223)](https://github.com/risingwavelabs/risingwave/pull/28223)
 - `412e625e89301112a3cf7bfe225c0a1e085c6f6f` [fix(cdc): enforce cross-system ordering for CDC keys (#26444)](https://github.com/risingwavelabs/risingwave/pull/26444)
 
 ## nightly-20261201
