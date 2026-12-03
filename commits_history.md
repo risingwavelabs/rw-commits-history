@@ -1,6 +1,7 @@
 # Nightly builds
 <details><summary>list of all night builds</summary>
 
+- `20261203` `b17b5b2945460169b6adaf73a3f5ea3feff6d7a9`
 - `20261202` `d4ef4ca76783d2a85ee6d9e8d0cf672807f06c87`
 - `20261201` `3612267cfebf53994fff3bbab15d153831ebcec4`
 - `20261130` `056dde65bb16619e680a7dd13d52893b39af97cb`
@@ -356,6 +357,9 @@
 > A release's SHA is the first commit's SHA listed in its section.
 
 ## Unreleased
+
+## nightly-20261203
+[compare changes with previous nightly build](https://github.com/risingwavelabs/risingwave/compare/d4ef4ca76783d2a85ee6d9e8d0cf672807f06c87...b17b5b2945460169b6adaf73a3f5ea3feff6d7a9)
 - `b17b5b2945460169b6adaf73a3f5ea3feff6d7a9` [fix(optimizer): simplify filter predicates before eliminating the filter (#28071)](https://github.com/risingwavelabs/risingwave/pull/28071)
 - `e12a8ad27386376483f039c470e030016e82a08e` [build: speed up local RisingWave compilation (#28224)](https://github.com/risingwavelabs/risingwave/pull/28224)
 
