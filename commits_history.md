@@ -1,6 +1,7 @@
 # Nightly builds
 <details><summary>list of all night builds</summary>
 
+- `20261204` `a3bb7bbb9543c958d0e347d35756e62b48970ebc`
 - `20261203` `b17b5b2945460169b6adaf73a3f5ea3feff6d7a9`
 - `20261202` `d4ef4ca76783d2a85ee6d9e8d0cf672807f06c87`
 - `20261201` `3612267cfebf53994fff3bbab15d153831ebcec4`
@@ -357,6 +358,9 @@
 > A release's SHA is the first commit's SHA listed in its section.
 
 ## Unreleased
+
+## nightly-20261204
+[compare changes with previous nightly build](https://github.com/risingwavelabs/risingwave/compare/b17b5b2945460169b6adaf73a3f5ea3feff6d7a9...a3bb7bbb9543c958d0e347d35756e62b48970ebc)
 - `a3bb7bbb9543c958d0e347d35756e62b48970ebc` [feat(storage): recover local Pin Cache index (2/9) (#27340)](https://github.com/risingwavelabs/risingwave/pull/27340)
 
 ## nightly-20261203
