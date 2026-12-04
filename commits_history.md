@@ -357,6 +357,7 @@
 > A release's SHA is the first commit's SHA listed in its section.
 
 ## Unreleased
+- `a3bb7bbb9543c958d0e347d35756e62b48970ebc` [feat(storage): recover local Pin Cache index (2/9) (#27340)](https://github.com/risingwavelabs/risingwave/pull/27340)
 
 ## nightly-20261203
 [compare changes with previous nightly build](https://github.com/risingwavelabs/risingwave/compare/d4ef4ca76783d2a85ee6d9e8d0cf672807f06c87...b17b5b2945460169b6adaf73a3f5ea3feff6d7a9)
