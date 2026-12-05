@@ -358,6 +358,7 @@
 > A release's SHA is the first commit's SHA listed in its section.
 
 ## Unreleased
+- `eb41b2859b41fd71db5b20951888bb2f47e1679f` [fix(batch): fix duplicate hash agg groups and spill writer memory growth (#27860)](https://github.com/risingwavelabs/risingwave/pull/27860)
 
 ## nightly-20261204
 [compare changes with previous nightly build](https://github.com/risingwavelabs/risingwave/compare/b17b5b2945460169b6adaf73a3f5ea3feff6d7a9...a3bb7bbb9543c958d0e347d35756e62b48970ebc)
