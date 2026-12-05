@@ -1,6 +1,7 @@
 # Nightly builds
 <details><summary>list of all night builds</summary>
 
+- `20261205` `eb41b2859b41fd71db5b20951888bb2f47e1679f`
 - `20261204` `a3bb7bbb9543c958d0e347d35756e62b48970ebc`
 - `20261203` `b17b5b2945460169b6adaf73a3f5ea3feff6d7a9`
 - `20261202` `d4ef4ca76783d2a85ee6d9e8d0cf672807f06c87`
@@ -358,6 +359,9 @@
 > A release's SHA is the first commit's SHA listed in its section.
 
 ## Unreleased
+
+## nightly-20261205
+[compare changes with previous nightly build](https://github.com/risingwavelabs/risingwave/compare/a3bb7bbb9543c958d0e347d35756e62b48970ebc...eb41b2859b41fd71db5b20951888bb2f47e1679f)
 - `eb41b2859b41fd71db5b20951888bb2f47e1679f` [fix(batch): fix duplicate hash agg groups and spill writer memory growth (#27860)](https://github.com/risingwavelabs/risingwave/pull/27860)
 
 ## nightly-20261204
