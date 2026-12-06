@@ -1,6 +1,7 @@
 # Nightly builds
 <details><summary>list of all night builds</summary>
 
+- `20261206` `3eb33f53a8089b486f0546608811420f92f3fced`
 - `20261205` `eb41b2859b41fd71db5b20951888bb2f47e1679f`
 - `20261204` `a3bb7bbb9543c958d0e347d35756e62b48970ebc`
 - `20261203` `b17b5b2945460169b6adaf73a3f5ea3feff6d7a9`
@@ -359,6 +360,9 @@
 > A release's SHA is the first commit's SHA listed in its section.
 
 ## Unreleased
+
+## nightly-20261206
+[compare changes with previous nightly build](https://github.com/risingwavelabs/risingwave/compare/eb41b2859b41fd71db5b20951888bb2f47e1679f...3eb33f53a8089b486f0546608811420f92f3fced)
 - `3eb33f53a8089b486f0546608811420f92f3fced` [fix(cdc): close stale MySQL and MariaDB binlog connections non-gracefully by default (#28290)](https://github.com/risingwavelabs/risingwave/pull/28290)
 - `f936997ccf4adc3601735405f761db09242c5e6b` [test(stream): enqueue buffered exchange requests before flushing (#28291)](https://github.com/risingwavelabs/risingwave/pull/28291)
 - `cdca089481e13c27446518cdea72a40601ab01d1` [fix(frontend): store default expressions with now() rewritten to proctime() for sink-into-table (#28103)](https://github.com/risingwavelabs/risingwave/pull/28103)
