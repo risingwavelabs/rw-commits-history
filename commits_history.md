@@ -360,6 +360,9 @@
 > A release's SHA is the first commit's SHA listed in its section.
 
 ## Unreleased
+- `96497cd80b37e28b2e4ea2b7b1c062cd3708c208` [chore(deps): pin Foyer to upstream (#27829)](https://github.com/risingwavelabs/risingwave/pull/27829)
+- `0bc069f45c7211a01e1c7b19bfbc8f001904ba60` [ci: check the Debezium submodule per target branch, and cover CDC upgrades in the backwards compat test (#28262)](https://github.com/risingwavelabs/risingwave/pull/28262)
+- `7a16392b4936b05b075218cefd247a4775c0b3e1` [chore(deps): trial Rust nightly-2026-11-23 (#28163)](https://github.com/risingwavelabs/risingwave/pull/28163)
 
 ## nightly-20261206
 [compare changes with previous nightly build](https://github.com/risingwavelabs/risingwave/compare/eb41b2859b41fd71db5b20951888bb2f47e1679f...3eb33f53a8089b486f0546608811420f92f3fced)
