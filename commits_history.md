@@ -360,6 +360,10 @@
 > A release's SHA is the first commit's SHA listed in its section.
 
 ## Unreleased
+- `1e85e992e6697af9f372a5503a310dd76806e1c1` [refactor: drive full reload refreshes with load mutations and progress reports (#27643)](https://github.com/risingwavelabs/risingwave/pull/27643)
+- `ec9f250c17152aff86cdf1dc7d3db2d5574eba12` [chore(build): silence Cargo manifest and rustc solver warnings on nightly-2026-11-23 (#28303)](https://github.com/risingwavelabs/risingwave/pull/28303)
+- `dbf8d0d53a0819624a673af12db5e6711d5a2c6c` [fix(kafka): bump librdkafka to 2.10.1 (#28245)](https://github.com/risingwavelabs/risingwave/pull/28245)
+- `bd021aabc4bbe1ed2e1cfc45670f5f9a9ddb50c1` [fix(fe): differentiate COMMENT ON handling for materialized views and tables (#25801)](https://github.com/risingwavelabs/risingwave/pull/25801)
 - `96497cd80b37e28b2e4ea2b7b1c062cd3708c208` [chore(deps): pin Foyer to upstream (#27829)](https://github.com/risingwavelabs/risingwave/pull/27829)
 - `0bc069f45c7211a01e1c7b19bfbc8f001904ba60` [ci: check the Debezium submodule per target branch, and cover CDC upgrades in the backwards compat test (#28262)](https://github.com/risingwavelabs/risingwave/pull/28262)
 - `7a16392b4936b05b075218cefd247a4775c0b3e1` [chore(deps): trial Rust nightly-2026-11-23 (#28163)](https://github.com/risingwavelabs/risingwave/pull/28163)
