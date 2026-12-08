@@ -360,6 +360,7 @@
 > A release's SHA is the first commit's SHA listed in its section.
 
 ## Unreleased
+- `5c50387d546f1057c69e1cbf9e3ffc1f5997c74b` [chore(deps): Ignore lance, datafusion, deltalake, opendal (#27274)](https://github.com/risingwavelabs/risingwave/pull/27274)
 - `1e85e992e6697af9f372a5503a310dd76806e1c1` [refactor: drive full reload refreshes with load mutations and progress reports (#27643)](https://github.com/risingwavelabs/risingwave/pull/27643)
 - `ec9f250c17152aff86cdf1dc7d3db2d5574eba12` [chore(build): silence Cargo manifest and rustc solver warnings on nightly-2026-11-23 (#28303)](https://github.com/risingwavelabs/risingwave/pull/28303)
 - `dbf8d0d53a0819624a673af12db5e6711d5a2c6c` [fix(kafka): bump librdkafka to 2.10.1 (#28245)](https://github.com/risingwavelabs/risingwave/pull/28245)
