@@ -360,6 +360,15 @@
 > A release's SHA is the first commit's SHA listed in its section.
 
 ## Unreleased
+- `cf554bd1c3664462289fb8be126f49df23f7ca87` [fix(sqlparser): never print the value of CREATE/ALTER SECRET (#28338)](https://github.com/risingwavelabs/risingwave/pull/28338)
+- `aabeeba7f616f724f774dd0564dc345a5ca52178` [chore(deps): drop direct mysql_common dependency in favour of mysql_async re-exports, again (#28217)](https://github.com/risingwavelabs/risingwave/pull/28217)
+- `2cb9173baf8a2c86b25d24990ba46cfe6adeeacf` [fix(storage): align reverse scan epoch visibility with forward scans (#28326)](https://github.com/risingwavelabs/risingwave/pull/28326)
+- `41d812788c86b3ff5429b9c249bcec9d78fd7953` [ci: automate Debezium release refs and backport guidance (#28320)](https://github.com/risingwavelabs/risingwave/pull/28320)
+- `088bafa1b886a0f993f3aef9db3efc3e02d43bf0` [fix(connector): keep refreshing Kafka OIDC tokens after a request fails without a message (#28319)](https://github.com/risingwavelabs/risingwave/pull/28319)
+- `dd588d43410796feeaad3d835a9f43ad126e1871` [feat(connector): support SigV4 auth for OpenSearch sink (#27299)](https://github.com/risingwavelabs/risingwave/pull/27299)
+- `c4da91e02819b1564ddfbf41b8faaa06be5c3684` [fix(connector): build the static libcurl with poll() for Kafka OIDC (#28315)](https://github.com/risingwavelabs/risingwave/pull/28315)
+- `d50bb680bf8b8f4233edb2ae24e0576292e29be4` [fix(meta): use stable job IDs for replacement actor placement (#28247)](https://github.com/risingwavelabs/risingwave/pull/28247)
+- `e4364df0975543a7e263619670c9fd7510698bd8` [fix(cdc): resolve PostgreSQL types outside search_path (#28232)](https://github.com/risingwavelabs/risingwave/pull/28232)
 - `5c50387d546f1057c69e1cbf9e3ffc1f5997c74b` [chore(deps): Ignore lance, datafusion, deltalake, opendal (#27274)](https://github.com/risingwavelabs/risingwave/pull/27274)
 - `1e85e992e6697af9f372a5503a310dd76806e1c1` [refactor: drive full reload refreshes with load mutations and progress reports (#27643)](https://github.com/risingwavelabs/risingwave/pull/27643)
 - `ec9f250c17152aff86cdf1dc7d3db2d5574eba12` [chore(build): silence Cargo manifest and rustc solver warnings on nightly-2026-11-23 (#28303)](https://github.com/risingwavelabs/risingwave/pull/28303)
