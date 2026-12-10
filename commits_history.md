@@ -360,6 +360,8 @@
 > A release's SHA is the first commit's SHA listed in its section.
 
 ## Unreleased
+- `3d17a234ed5b3b23f6a00e4830b5512e39188080` [ci: run the backwards compat test in a 4-core container and restore SQL Server CDC (#28366)](https://github.com/risingwavelabs/risingwave/pull/28366)
+- `169194b6be58393ccf00e15e5238d4d970d012ab` [fix(cdc): reject Oracle NUMBER columns beyond the decimal range and temporary heartbeat tables (#28362)](https://github.com/risingwavelabs/risingwave/pull/28362)
 - `9fc243803f06681b4d3ade859067512df6fe91de` [fix(connector): update rust-rdkafka to avoid Kafka offset validation deadlock (#28352)](https://github.com/risingwavelabs/risingwave/pull/28352)
 - `11c8785384f83525828e544e4271e858b5270fc1` [fix(connector): disallow static S3 credentials when Iceberg vended credentials are enabled (#28258)](https://github.com/risingwavelabs/risingwave/pull/28258)
 - `cf554bd1c3664462289fb8be126f49df23f7ca87` [fix(sqlparser): never print the value of CREATE/ALTER SECRET (#28338)](https://github.com/risingwavelabs/risingwave/pull/28338)
