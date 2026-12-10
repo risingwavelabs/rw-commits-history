@@ -360,6 +360,8 @@
 > A release's SHA is the first commit's SHA listed in its section.
 
 ## Unreleased
+- `9fc243803f06681b4d3ade859067512df6fe91de` [fix(connector): update rust-rdkafka to avoid Kafka offset validation deadlock (#28352)](https://github.com/risingwavelabs/risingwave/pull/28352)
+- `11c8785384f83525828e544e4271e858b5270fc1` [fix(connector): disallow static S3 credentials when Iceberg vended credentials are enabled (#28258)](https://github.com/risingwavelabs/risingwave/pull/28258)
 - `cf554bd1c3664462289fb8be126f49df23f7ca87` [fix(sqlparser): never print the value of CREATE/ALTER SECRET (#28338)](https://github.com/risingwavelabs/risingwave/pull/28338)
 - `aabeeba7f616f724f774dd0564dc345a5ca52178` [chore(deps): drop direct mysql_common dependency in favour of mysql_async re-exports, again (#28217)](https://github.com/risingwavelabs/risingwave/pull/28217)
 - `2cb9173baf8a2c86b25d24990ba46cfe6adeeacf` [fix(storage): align reverse scan epoch visibility with forward scans (#28326)](https://github.com/risingwavelabs/risingwave/pull/28326)
