@@ -360,6 +360,7 @@
 > A release's SHA is the first commit's SHA listed in its section.
 
 ## Unreleased
+- `753962f52e98eab167f06692316d0f0672957ca0` [test(cdc): connect the Oracle discovery timeout test to a single address (#28418)](https://github.com/risingwavelabs/risingwave/pull/28418)
 - `ec5522553b30cb37cb50ced6cf35a83f5563408f` [chore(deps): simplify firestore after 0.57 bump (#28312)](https://github.com/risingwavelabs/risingwave/pull/28312)
 - `a33c1a17fcbeb1c6f021e4503d1dc75ae75cf713` [fix(optimizer): enforce execution placement in local batch plans (#28324)](https://github.com/risingwavelabs/risingwave/pull/28324)
 - `1408c83cc81e5baf4ddc8f7e4136d38d351f6dfd` [perf(stream): intern MATCH_RECOGNIZE pattern variables in the walk (#27255)](https://github.com/risingwavelabs/risingwave/pull/27255)
