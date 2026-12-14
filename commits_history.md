@@ -360,6 +360,12 @@
 > A release's SHA is the first commit's SHA listed in its section.
 
 ## Unreleased
+- `ec5522553b30cb37cb50ced6cf35a83f5563408f` [chore(deps): simplify firestore after 0.57 bump (#28312)](https://github.com/risingwavelabs/risingwave/pull/28312)
+- `a33c1a17fcbeb1c6f021e4503d1dc75ae75cf713` [fix(optimizer): enforce execution placement in local batch plans (#28324)](https://github.com/risingwavelabs/risingwave/pull/28324)
+- `1408c83cc81e5baf4ddc8f7e4136d38d351f6dfd` [perf(stream): intern MATCH_RECOGNIZE pattern variables in the walk (#27255)](https://github.com/risingwavelabs/risingwave/pull/27255)
+- `61204bed10834d0fd93e01c10c20872c0ee5814f` [feat(streaming): configure the HTTP/2 stream window for exchange clients (#28395)](https://github.com/risingwavelabs/risingwave/pull/28395)
+- `63431962fed9a75c9df58ed7832a20f9721f3214` [fix(test): unblock Pub/Sub test data setup by pinning pin-project-lite (#28427)](https://github.com/risingwavelabs/risingwave/pull/28427)
+- `e54e866fa058a08de71bec7eb04de1b5df55b297` [fix(cdc): harden Oracle CDC snapshot reads and schema discovery against large rows, wide NUMBER columns, and stuck queries (#28388)](https://github.com/risingwavelabs/risingwave/pull/28388)
 - `be0db46a333154396ed597558bc693535d23f975` [perf(frontend): index system catalog ACL grants by object (#28257)](https://github.com/risingwavelabs/risingwave/pull/28257)
 - `6134cd8feab7f6b9816b7c326e578784cebac8de` [ci: extend Iceberg release E2E timeout to 25 minutes (#28411)](https://github.com/risingwavelabs/risingwave/pull/28411)
 - `3d17a234ed5b3b23f6a00e4830b5512e39188080` [ci: run the backwards compat test in a 4-core container and restore SQL Server CDC (#28366)](https://github.com/risingwavelabs/risingwave/pull/28366)
