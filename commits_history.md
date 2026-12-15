@@ -360,6 +360,10 @@
 > A release's SHA is the first commit's SHA listed in its section.
 
 ## Unreleased
+- `64e441979968a7c1be5bcf757a9427f4b6d24340` [chore(deps): bump hmac from 0.12.1 to 0.13.0 (#25204)](https://github.com/risingwavelabs/risingwave/pull/25204)
+- `16b859c15aeff89452308f5363411d0febc748f9` [perf(optimizer): push batch limits into scans through input-ref projections (#28142)](https://github.com/risingwavelabs/risingwave/pull/28142)
+- `d08583b5129a358df4f627abb1e1b369f23b92f6` [chore(deps): bump firestore from 0.57.3 to 0.58.0 (#28441)](https://github.com/risingwavelabs/risingwave/pull/28441)
+- `3c320ab76816527a12bb535703939a67b29387ba` [fix(stream): skip NULL event times in watermark filter and EOWC executors (#28144)](https://github.com/risingwavelabs/risingwave/pull/28144)
 - `753962f52e98eab167f06692316d0f0672957ca0` [test(cdc): connect the Oracle discovery timeout test to a single address (#28418)](https://github.com/risingwavelabs/risingwave/pull/28418)
 - `ec5522553b30cb37cb50ced6cf35a83f5563408f` [chore(deps): simplify firestore after 0.57 bump (#28312)](https://github.com/risingwavelabs/risingwave/pull/28312)
 - `a33c1a17fcbeb1c6f021e4503d1dc75ae75cf713` [fix(optimizer): enforce execution placement in local batch plans (#28324)](https://github.com/risingwavelabs/risingwave/pull/28324)
