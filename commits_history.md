@@ -360,6 +360,7 @@
 > A release's SHA is the first commit's SHA listed in its section.
 
 ## Unreleased
+- `71dc14d074ed33019b344fbfc51f31a248fdcdd8` [fix(pgwire): report SQLSTATE 42601 for SQL syntax errors (#28400)](https://github.com/risingwavelabs/risingwave/pull/28400)
 - `64e441979968a7c1be5bcf757a9427f4b6d24340` [chore(deps): bump hmac from 0.12.1 to 0.13.0 (#25204)](https://github.com/risingwavelabs/risingwave/pull/25204)
 - `16b859c15aeff89452308f5363411d0febc748f9` [perf(optimizer): push batch limits into scans through input-ref projections (#28142)](https://github.com/risingwavelabs/risingwave/pull/28142)
 - `d08583b5129a358df4f627abb1e1b369f23b92f6` [chore(deps): bump firestore from 0.57.3 to 0.58.0 (#28441)](https://github.com/risingwavelabs/risingwave/pull/28441)
