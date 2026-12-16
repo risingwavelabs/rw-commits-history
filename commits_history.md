@@ -1,6 +1,7 @@
 # Nightly builds
 <details><summary>list of all night builds</summary>
 
+- `20261216` `a50177e8a92a51207972bbf2e81336aef2d77d51`
 - `20261206` `3eb33f53a8089b486f0546608811420f92f3fced`
 - `20261205` `eb41b2859b41fd71db5b20951888bb2f47e1679f`
 - `20261204` `a3bb7bbb9543c958d0e347d35756e62b48970ebc`
@@ -360,6 +361,9 @@
 > A release's SHA is the first commit's SHA listed in its section.
 
 ## Unreleased
+
+## nightly-20261216
+[compare changes with previous nightly build](https://github.com/risingwavelabs/risingwave/compare/3eb33f53a8089b486f0546608811420f92f3fced...a50177e8a92a51207972bbf2e81336aef2d77d51)
 - `a50177e8a92a51207972bbf2e81336aef2d77d51` [build(docker): fix jeprof path following new toolchain's layout v2 (#28406)](https://github.com/risingwavelabs/risingwave/pull/28406)
 - `01b5fd9c4e1bab826883d6b2eb4cac616ca19966` [fix(source): cut chunks before jsonb limit (#28377)](https://github.com/risingwavelabs/risingwave/pull/28377)
 - `9dadacca65092cbe7046719b5728cab4108be171` [perf(stream): cache path-independent DEFINE verdicts per MATCH_RECOGNIZE matcher (#27245)](https://github.com/risingwavelabs/risingwave/pull/27245)
