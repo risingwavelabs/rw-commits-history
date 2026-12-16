@@ -360,6 +360,15 @@
 > A release's SHA is the first commit's SHA listed in its section.
 
 ## Unreleased
+- `a50177e8a92a51207972bbf2e81336aef2d77d51` [build(docker): fix jeprof path following new toolchain's layout v2 (#28406)](https://github.com/risingwavelabs/risingwave/pull/28406)
+- `01b5fd9c4e1bab826883d6b2eb4cac616ca19966` [fix(source): cut chunks before jsonb limit (#28377)](https://github.com/risingwavelabs/risingwave/pull/28377)
+- `9dadacca65092cbe7046719b5728cab4108be171` [perf(stream): cache path-independent DEFINE verdicts per MATCH_RECOGNIZE matcher (#27245)](https://github.com/risingwavelabs/risingwave/pull/27245)
+- `d2ee1064964135f5b5e6ee392bfb3d579638eda0` [chore(deps): Bump axum-extra from 0.9.3 to 0.12.5 (#24294)](https://github.com/risingwavelabs/risingwave/pull/24294)
+- `d2a9001cf01280c4094c1b43c109793e8e752e1d` [fix(meta): redact credentials in the system parameter mismatch warning and in backup_storage_url (#28365)](https://github.com/risingwavelabs/risingwave/pull/28365)
+- `4d79cd66f66b828e9b984b00a70b29a014ba64a7` [fix(stream): do not delete rows cleaned by watermark in append-only hash join (#28476)](https://github.com/risingwavelabs/risingwave/pull/28476)
+- `8a490393e0f7a08db0876c39dcaa9109f8621928` [chore(build): remove legacy OSSRH publishing from Java builds (#28477)](https://github.com/risingwavelabs/risingwave/pull/28477)
+- `992aa5111240353b87506ac1728ac494b0ef924a` [fix(frontend): run DataFusion plans for Iceberg queries over the extended protocol (#28342)](https://github.com/risingwavelabs/risingwave/pull/28342)
+- `50817c243a07d64e9fb7c066563ffbc0129cf5c8` [fix(build): bump gRPC Java to 1.76.0 for native Apple Silicon codegen (#28478)](https://github.com/risingwavelabs/risingwave/pull/28478)
 - `71dc14d074ed33019b344fbfc51f31a248fdcdd8` [fix(pgwire): report SQLSTATE 42601 for SQL syntax errors (#28400)](https://github.com/risingwavelabs/risingwave/pull/28400)
 - `64e441979968a7c1be5bcf757a9427f4b6d24340` [chore(deps): bump hmac from 0.12.1 to 0.13.0 (#25204)](https://github.com/risingwavelabs/risingwave/pull/25204)
 - `16b859c15aeff89452308f5363411d0febc748f9` [perf(optimizer): push batch limits into scans through input-ref projections (#28142)](https://github.com/risingwavelabs/risingwave/pull/28142)
