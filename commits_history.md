@@ -361,6 +361,14 @@
 > A release's SHA is the first commit's SHA listed in its section.
 
 ## Unreleased
+- `d5b54b51786f62bab2ece373e2e1ef3a77e6e6d0` [fix(sink): precheck Iceberg schema changes before barriers (#28327)](https://github.com/risingwavelabs/risingwave/pull/28327)
+- `42c6c5f4da2a03a74ce90199db1bf5e6b9b38192` [feat(stream): count MATCH_RECOGNIZE visits that spend the scan budget without progress, and a dashboard row (#27268)](https://github.com/risingwavelabs/risingwave/pull/27268)
+- `accc8e98e47f7ffab3cc954af212388ddb385bef` [perf(stream): reuse the MATCH_RECOGNIZE walk's buffers across the starts of a scan (#27257)](https://github.com/risingwavelabs/risingwave/pull/27257)
+- `fda43ccca04f6e94aa6bb734f1923b524e0e66ed` [feat(expr): support writer-style anymap functions (#25021)](https://github.com/risingwavelabs/risingwave/pull/25021)
+- `1ddb94ea90643dae543144eac406042bf69508f8` [feat(meta): configure gRPC keepalive for compute and stream clients (#28447)](https://github.com/risingwavelabs/risingwave/pull/28447)
+- `600d4e56d3aba445a0e67af78468d2cfe910b277` [fix(connector): use the Kafka EOF offset for split progress (#28349)](https://github.com/risingwavelabs/risingwave/pull/28349)
+- `8eb024c35b775ed89b0eea3e80dfbb16ae530067` [fix(stream): drop the watermark of the side an outer join pads with NULL (#28160)](https://github.com/risingwavelabs/risingwave/pull/28160)
+- `28b7a5e2063f97c4128aeaee8a134b0530e36f6f` [perf(optimizer): skip redundant DISTINCT over a left anti join (#28208)](https://github.com/risingwavelabs/risingwave/pull/28208)
 
 ## nightly-20261216
 [compare changes with previous nightly build](https://github.com/risingwavelabs/risingwave/compare/3eb33f53a8089b486f0546608811420f92f3fced...a50177e8a92a51207972bbf2e81336aef2d77d51)
