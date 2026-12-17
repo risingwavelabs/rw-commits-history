@@ -1,6 +1,7 @@
 # Nightly builds
 <details><summary>list of all night builds</summary>
 
+- `20261217` `d5b54b51786f62bab2ece373e2e1ef3a77e6e6d0`
 - `20261216` `a50177e8a92a51207972bbf2e81336aef2d77d51`
 - `20261206` `3eb33f53a8089b486f0546608811420f92f3fced`
 - `20261205` `eb41b2859b41fd71db5b20951888bb2f47e1679f`
@@ -361,6 +362,9 @@
 > A release's SHA is the first commit's SHA listed in its section.
 
 ## Unreleased
+
+## nightly-20261217
+[compare changes with previous nightly build](https://github.com/risingwavelabs/risingwave/compare/a50177e8a92a51207972bbf2e81336aef2d77d51...d5b54b51786f62bab2ece373e2e1ef3a77e6e6d0)
 - `d5b54b51786f62bab2ece373e2e1ef3a77e6e6d0` [fix(sink): precheck Iceberg schema changes before barriers (#28327)](https://github.com/risingwavelabs/risingwave/pull/28327)
 - `42c6c5f4da2a03a74ce90199db1bf5e6b9b38192` [feat(stream): count MATCH_RECOGNIZE visits that spend the scan budget without progress, and a dashboard row (#27268)](https://github.com/risingwavelabs/risingwave/pull/27268)
 - `accc8e98e47f7ffab3cc954af212388ddb385bef` [perf(stream): reuse the MATCH_RECOGNIZE walk's buffers across the starts of a scan (#27257)](https://github.com/risingwavelabs/risingwave/pull/27257)
