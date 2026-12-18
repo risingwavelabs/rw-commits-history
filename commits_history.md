@@ -362,6 +362,13 @@
 > A release's SHA is the first commit's SHA listed in its section.
 
 ## Unreleased
+- `260ef2bfdcd56bb1ff7c2880b8efc006796833b9` [fix(cdc): preserve literal values during template substitution (#28080)](https://github.com/risingwavelabs/risingwave/pull/28080)
+- `c66555663653144513f9c312e63db432cae87fb5` [chore(deps): bump the opentelemetry group across 1 directory with 5 updates (#28129)](https://github.com/risingwavelabs/risingwave/pull/28129)
+- `0672fa1e0ba21b568d18e1fa3b162fb4c05e59c8` [chore(deps): drop duplicate crates with compatible updates and jsonwebtoken 11 (#28286)](https://github.com/risingwavelabs/risingwave/pull/28286)
+- `47d6cc6c7122070c5a321b2a88dfee0292f55891` [refactor(batch): make the spilling sort an external merge sort (#27861)](https://github.com/risingwavelabs/risingwave/pull/27861)
+- `03d73852a2ae19ca5893f8ae43992c8f5b4ebc81` [fix(frontend): put the columns a join makes equal in one watermark group (#28162)](https://github.com/risingwavelabs/risingwave/pull/28162)
+- `0ca2ebea0eb020c823b7a3275d4826fc47ff4de6` [fix(compute): compare the stored value when the JNI OnceLocks are already set (#28511)](https://github.com/risingwavelabs/risingwave/pull/28511)
+- `6e10e4c2e33a06c9e250b044769ca7a76b597145` [feat(frontend): support views in fixed backfill order (#28379)](https://github.com/risingwavelabs/risingwave/pull/28379)
 
 ## nightly-20261217
 [compare changes with previous nightly build](https://github.com/risingwavelabs/risingwave/compare/a50177e8a92a51207972bbf2e81336aef2d77d51...d5b54b51786f62bab2ece373e2e1ef3a77e6e6d0)
