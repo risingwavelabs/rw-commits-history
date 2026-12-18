@@ -1,6 +1,7 @@
 # Nightly builds
 <details><summary>list of all night builds</summary>
 
+- `20261218` `260ef2bfdcd56bb1ff7c2880b8efc006796833b9`
 - `20261217` `d5b54b51786f62bab2ece373e2e1ef3a77e6e6d0`
 - `20261216` `a50177e8a92a51207972bbf2e81336aef2d77d51`
 - `20261206` `3eb33f53a8089b486f0546608811420f92f3fced`
@@ -362,6 +363,10 @@
 > A release's SHA is the first commit's SHA listed in its section.
 
 ## Unreleased
+- `79e29154309d776a37dac40c2764869ee05c5b5a` [chore(deps): bump tokio-postgres from 0.7.10 to 0.7.18 (#28287)](https://github.com/risingwavelabs/risingwave/pull/28287)
+
+## nightly-20261218
+[compare changes with previous nightly build](https://github.com/risingwavelabs/risingwave/compare/d5b54b51786f62bab2ece373e2e1ef3a77e6e6d0...260ef2bfdcd56bb1ff7c2880b8efc006796833b9)
 - `260ef2bfdcd56bb1ff7c2880b8efc006796833b9` [fix(cdc): preserve literal values during template substitution (#28080)](https://github.com/risingwavelabs/risingwave/pull/28080)
 - `c66555663653144513f9c312e63db432cae87fb5` [chore(deps): bump the opentelemetry group across 1 directory with 5 updates (#28129)](https://github.com/risingwavelabs/risingwave/pull/28129)
 - `0672fa1e0ba21b568d18e1fa3b162fb4c05e59c8` [chore(deps): drop duplicate crates with compatible updates and jsonwebtoken 11 (#28286)](https://github.com/risingwavelabs/risingwave/pull/28286)
