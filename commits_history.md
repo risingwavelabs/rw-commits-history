@@ -1,6 +1,7 @@
 # Nightly builds
 <details><summary>list of all night builds</summary>
 
+- `20261220` `f7d23a7194fe6801bdf99e5bb067193778a66db4`
 - `20261219` `79e29154309d776a37dac40c2764869ee05c5b5a`
 - `20261218` `260ef2bfdcd56bb1ff7c2880b8efc006796833b9`
 - `20261217` `d5b54b51786f62bab2ece373e2e1ef3a77e6e6d0`
@@ -364,6 +365,9 @@
 > A release's SHA is the first commit's SHA listed in its section.
 
 ## Unreleased
+
+## nightly-20261220
+[compare changes with previous nightly build](https://github.com/risingwavelabs/risingwave/compare/79e29154309d776a37dac40c2764869ee05c5b5a...f7d23a7194fe6801bdf99e5bb067193778a66db4)
 - `f7d23a7194fe6801bdf99e5bb067193778a66db4` [fix(kafka): allow disabling client metrics push (#28236)](https://github.com/risingwavelabs/risingwave/pull/28236)
 - `1e0c123543d35e1eaeabc517be2da442748e44e3` [perf: use SST filters for lookups by index key (#28475)](https://github.com/risingwavelabs/risingwave/pull/28475)
 - `137abbed4cfc2fbfae4c1e7971be4fe832d73dec` [fix(stream): flush buffered CDC changes before stopping a backfill actor (#28457)](https://github.com/risingwavelabs/risingwave/pull/28457)
