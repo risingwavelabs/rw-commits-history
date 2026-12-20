@@ -364,6 +364,8 @@
 > A release's SHA is the first commit's SHA listed in its section.
 
 ## Unreleased
+- `f7d23a7194fe6801bdf99e5bb067193778a66db4` [fix(kafka): allow disabling client metrics push (#28236)](https://github.com/risingwavelabs/risingwave/pull/28236)
+- `1e0c123543d35e1eaeabc517be2da442748e44e3` [perf: use SST filters for lookups by index key (#28475)](https://github.com/risingwavelabs/risingwave/pull/28475)
 - `137abbed4cfc2fbfae4c1e7971be4fe832d73dec` [fix(stream): flush buffered CDC changes before stopping a backfill actor (#28457)](https://github.com/risingwavelabs/risingwave/pull/28457)
 
 ## nightly-20261219
