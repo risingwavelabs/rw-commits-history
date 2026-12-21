@@ -1,6 +1,7 @@
 # Nightly builds
 <details><summary>list of all night builds</summary>
 
+- `20261221` `ad5dadd02935728e0faaa0affbc251484c52752b`
 - `20261220` `f7d23a7194fe6801bdf99e5bb067193778a66db4`
 - `20261219` `79e29154309d776a37dac40c2764869ee05c5b5a`
 - `20261218` `260ef2bfdcd56bb1ff7c2880b8efc006796833b9`
@@ -365,6 +366,9 @@
 > A release's SHA is the first commit's SHA listed in its section.
 
 ## Unreleased
+
+## nightly-20261221
+[compare changes with previous nightly build](https://github.com/risingwavelabs/risingwave/compare/f7d23a7194fe6801bdf99e5bb067193778a66db4...ad5dadd02935728e0faaa0affbc251484c52752b)
 - `ad5dadd02935728e0faaa0affbc251484c52752b` [chore(cdc): upgrade Debezium to 3.7.1 (#28253)](https://github.com/risingwavelabs/risingwave/pull/28253)
 - `42610ced1c884085d546e1e212e2099f8d18288d` [chore(cdc): remove commented-out low-offset filters from parallel backfill (#28526)](https://github.com/risingwavelabs/risingwave/pull/28526)
 - `80c74a8a114aab93de3566b892a7d115a4f00d42` [feat(source): support PostgreSQL CDC on physical standbys (#28458)](https://github.com/risingwavelabs/risingwave/pull/28458)
