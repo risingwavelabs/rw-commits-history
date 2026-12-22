@@ -1,6 +1,7 @@
 # Nightly builds
 <details><summary>list of all night builds</summary>
 
+- `20261222` `49a8c554881ac68ab309826f437919b147ca323e`
 - `20261221` `ad5dadd02935728e0faaa0affbc251484c52752b`
 - `20261220` `f7d23a7194fe6801bdf99e5bb067193778a66db4`
 - `20261219` `79e29154309d776a37dac40c2764869ee05c5b5a`
@@ -366,6 +367,9 @@
 > A release's SHA is the first commit's SHA listed in its section.
 
 ## Unreleased
+
+## nightly-20261222
+[compare changes with previous nightly build](https://github.com/risingwavelabs/risingwave/compare/ad5dadd02935728e0faaa0affbc251484c52752b...49a8c554881ac68ab309826f437919b147ca323e)
 - `49a8c554881ac68ab309826f437919b147ca323e` [feat(connector): support native Pulsar PROTOBUF_NATIVE schemas (#27470)](https://github.com/risingwavelabs/risingwave/pull/27470)
 - `e137882cfc86086d124793823169b8bf3686b897` [fix(meta): reassign parallel CDC backfill splits on streaming job replacement (#28422)](https://github.com/risingwavelabs/risingwave/pull/28422)
 - `d2c4cc525371ee41386e1e00c48706fa603b9c7f` [chore(deps): bump prometheus-http-query from 0.9.0 to 0.10.2 (#28533)](https://github.com/risingwavelabs/risingwave/pull/28533)
