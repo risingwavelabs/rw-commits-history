@@ -366,6 +366,11 @@
 > A release's SHA is the first commit's SHA listed in its section.
 
 ## Unreleased
+- `49a8c554881ac68ab309826f437919b147ca323e` [feat(connector): support native Pulsar PROTOBUF_NATIVE schemas (#27470)](https://github.com/risingwavelabs/risingwave/pull/27470)
+- `e137882cfc86086d124793823169b8bf3686b897` [fix(meta): reassign parallel CDC backfill splits on streaming job replacement (#28422)](https://github.com/risingwavelabs/risingwave/pull/28422)
+- `d2c4cc525371ee41386e1e00c48706fa603b9c7f` [chore(deps): bump prometheus-http-query from 0.9.0 to 0.10.2 (#28533)](https://github.com/risingwavelabs/risingwave/pull/28533)
+- `4ac901100449e5f3a6a7cae358e1bd3a2fd28826` [refactor(batch): spill hash join and hash agg through hash partitions (#27863)](https://github.com/risingwavelabs/risingwave/pull/27863)
+- `56b3dd933070d6d77b96130af3c4d4734cc47e13` [fix(ci): compare PR coverage against PR-pipeline reports only (#28528)](https://github.com/risingwavelabs/risingwave/pull/28528)
 
 ## nightly-20261221
 [compare changes with previous nightly build](https://github.com/risingwavelabs/risingwave/compare/f7d23a7194fe6801bdf99e5bb067193778a66db4...ad5dadd02935728e0faaa0affbc251484c52752b)
