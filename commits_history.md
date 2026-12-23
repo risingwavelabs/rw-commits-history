@@ -367,6 +367,10 @@
 > A release's SHA is the first commit's SHA listed in its section.
 
 ## Unreleased
+- `6370476486fa01f69c6ec4fff977613caa423caf` [fix(meta): keep time travel complete after failed or unsaved commits (#28472)](https://github.com/risingwavelabs/risingwave/pull/28472)
+- `0a7eafa9e228d4636e7b4c3bbcb8560fa26a9ed3` [perf(batch): evaluate FILTER conditions of aggregates once per chunk (#28540)](https://github.com/risingwavelabs/risingwave/pull/28540)
+- `1a7e9f756a1c9ab5609e15fb70c799d9c9afa25c` [refactor: drop old-compiler workarounds and use newly stable std APIs (#28512)](https://github.com/risingwavelabs/risingwave/pull/28512)
+- `dc3effb5828cf70e6d8719abaa533b48bd8dc0a4` [ci: retry the remaining tests when their agent is reclaimed (#28549)](https://github.com/risingwavelabs/risingwave/pull/28549)
 
 ## nightly-20261222
 [compare changes with previous nightly build](https://github.com/risingwavelabs/risingwave/compare/ad5dadd02935728e0faaa0affbc251484c52752b...49a8c554881ac68ab309826f437919b147ca323e)
