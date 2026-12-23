@@ -1,6 +1,7 @@
 # Nightly builds
 <details><summary>list of all night builds</summary>
 
+- `20261223` `6370476486fa01f69c6ec4fff977613caa423caf`
 - `20261222` `49a8c554881ac68ab309826f437919b147ca323e`
 - `20261221` `ad5dadd02935728e0faaa0affbc251484c52752b`
 - `20261220` `f7d23a7194fe6801bdf99e5bb067193778a66db4`
@@ -367,6 +368,10 @@
 > A release's SHA is the first commit's SHA listed in its section.
 
 ## Unreleased
+- `8a20adbbe38fb7cf0ea4009a07e11d1df492df60` [fix(rate_limit): coalesce sub-millisecond waits so rate limits are not capped at ~1k/s (#27775)](https://github.com/risingwavelabs/risingwave/pull/27775)
+
+## nightly-20261223
+[compare changes with previous nightly build](https://github.com/risingwavelabs/risingwave/compare/49a8c554881ac68ab309826f437919b147ca323e...6370476486fa01f69c6ec4fff977613caa423caf)
 - `6370476486fa01f69c6ec4fff977613caa423caf` [fix(meta): keep time travel complete after failed or unsaved commits (#28472)](https://github.com/risingwavelabs/risingwave/pull/28472)
 - `0a7eafa9e228d4636e7b4c3bbcb8560fa26a9ed3` [perf(batch): evaluate FILTER conditions of aggregates once per chunk (#28540)](https://github.com/risingwavelabs/risingwave/pull/28540)
 - `1a7e9f756a1c9ab5609e15fb70c799d9c9afa25c` [refactor: drop old-compiler workarounds and use newly stable std APIs (#28512)](https://github.com/risingwavelabs/risingwave/pull/28512)
