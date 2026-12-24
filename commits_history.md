@@ -1,6 +1,7 @@
 # Nightly builds
 <details><summary>list of all night builds</summary>
 
+- `20261224` `df6932570d427d026ac12f8b4ec7e06385234c7a`
 - `20261223` `6370476486fa01f69c6ec4fff977613caa423caf`
 - `20261222` `49a8c554881ac68ab309826f437919b147ca323e`
 - `20261221` `ad5dadd02935728e0faaa0affbc251484c52752b`
@@ -368,6 +369,9 @@
 > A release's SHA is the first commit's SHA listed in its section.
 
 ## Unreleased
+
+## nightly-20261224
+[compare changes with previous nightly build](https://github.com/risingwavelabs/risingwave/compare/6370476486fa01f69c6ec4fff977613caa423caf...df6932570d427d026ac12f8b4ec7e06385234c7a)
 - `df6932570d427d026ac12f8b4ec7e06385234c7a` [fix(meta): abort dirty pending epochs of Iceberg pk-index sinks on recovery (#28563)](https://github.com/risingwavelabs/risingwave/pull/28563)
 - `5b3a7d59db4b742785cc979fa1815899dc821b75` [perf(stream): bind MATCH_RECOGNIZE membership tables only for running navigation (#28529)](https://github.com/risingwavelabs/risingwave/pull/28529)
 - `113168a297ae80db4cee59f1ef304ff0b931700f` [chore(deps): bump walkdir from 2.5.0 to 3.1.0 (#28560)](https://github.com/risingwavelabs/risingwave/pull/28560)
