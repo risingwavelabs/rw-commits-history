@@ -368,6 +368,9 @@
 > A release's SHA is the first commit's SHA listed in its section.
 
 ## Unreleased
+- `df6932570d427d026ac12f8b4ec7e06385234c7a` [fix(meta): abort dirty pending epochs of Iceberg pk-index sinks on recovery (#28563)](https://github.com/risingwavelabs/risingwave/pull/28563)
+- `5b3a7d59db4b742785cc979fa1815899dc821b75` [perf(stream): bind MATCH_RECOGNIZE membership tables only for running navigation (#28529)](https://github.com/risingwavelabs/risingwave/pull/28529)
+- `113168a297ae80db4cee59f1ef304ff0b931700f` [chore(deps): bump walkdir from 2.5.0 to 3.1.0 (#28560)](https://github.com/risingwavelabs/risingwave/pull/28560)
 - `8a20adbbe38fb7cf0ea4009a07e11d1df492df60` [fix(rate_limit): coalesce sub-millisecond waits so rate limits are not capped at ~1k/s (#27775)](https://github.com/risingwavelabs/risingwave/pull/27775)
 
 ## nightly-20261223
