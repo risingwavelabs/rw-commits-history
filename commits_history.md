@@ -1,6 +1,7 @@
 # Nightly builds
 <details><summary>list of all night builds</summary>
 
+- `20261225` `397d48bdcbb1646162f45c6a860f8a371a081e3e`
 - `20261224` `df6932570d427d026ac12f8b4ec7e06385234c7a`
 - `20261223` `6370476486fa01f69c6ec4fff977613caa423caf`
 - `20261222` `49a8c554881ac68ab309826f437919b147ca323e`
@@ -369,6 +370,11 @@
 > A release's SHA is the first commit's SHA listed in its section.
 
 ## Unreleased
+- `1eab1415d391f660ab28c83ff3ef045fb689ff0a` [fix(pg-cdc): preserve unchanged TOASTed UUID, integer, bigint and date arrays (#28437)](https://github.com/risingwavelabs/risingwave/pull/28437)
+- `cbbe3f289a0e1033b5fd207ea97fd40662b34ddd` [fix(meta): remove stale actor placements after snapshot backfill cancellation (#28570)](https://github.com/risingwavelabs/risingwave/pull/28570)
+
+## nightly-20261225
+[compare changes with previous nightly build](https://github.com/risingwavelabs/risingwave/compare/df6932570d427d026ac12f8b4ec7e06385234c7a...397d48bdcbb1646162f45c6a860f8a371a081e3e)
 - `397d48bdcbb1646162f45c6a860f8a371a081e3e` [fix(cdc): prevent SQL Server CDC data loss on mid-transaction reader restart (#28483)](https://github.com/risingwavelabs/risingwave/pull/28483)
 
 ## nightly-20261224
