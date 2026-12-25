@@ -369,6 +369,7 @@
 > A release's SHA is the first commit's SHA listed in its section.
 
 ## Unreleased
+- `397d48bdcbb1646162f45c6a860f8a371a081e3e` [fix(cdc): prevent SQL Server CDC data loss on mid-transaction reader restart (#28483)](https://github.com/risingwavelabs/risingwave/pull/28483)
 
 ## nightly-20261224
 [compare changes with previous nightly build](https://github.com/risingwavelabs/risingwave/compare/6370476486fa01f69c6ec4fff977613caa423caf...df6932570d427d026ac12f8b4ec7e06385234c7a)
