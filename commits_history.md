@@ -1,7 +1,7 @@
 # Nightly builds
 <details><summary>list of all night builds</summary>
 
-- `20261226` `1eab1415d391f660ab28c83ff3ef045fb689ff0a`
+- `20261227` `1eab1415d391f660ab28c83ff3ef045fb689ff0a`
 - `20261225` `397d48bdcbb1646162f45c6a860f8a371a081e3e`
 - `20261224` `df6932570d427d026ac12f8b4ec7e06385234c7a`
 - `20261223` `6370476486fa01f69c6ec4fff977613caa423caf`
@@ -372,7 +372,7 @@
 
 ## Unreleased
 
-## nightly-20261226
+## nightly-20261227
 [compare changes with previous nightly build](https://github.com/risingwavelabs/risingwave/compare/397d48bdcbb1646162f45c6a860f8a371a081e3e...1eab1415d391f660ab28c83ff3ef045fb689ff0a)
 - `1eab1415d391f660ab28c83ff3ef045fb689ff0a` [fix(pg-cdc): preserve unchanged TOASTed UUID, integer, bigint and date arrays (#28437)](https://github.com/risingwavelabs/risingwave/pull/28437)
 - `cbbe3f289a0e1033b5fd207ea97fd40662b34ddd` [fix(meta): remove stale actor placements after snapshot backfill cancellation (#28570)](https://github.com/risingwavelabs/risingwave/pull/28570)
