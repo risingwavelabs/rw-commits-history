@@ -371,6 +371,9 @@
 > A release's SHA is the first commit's SHA listed in its section.
 
 ## Unreleased
+- `d9e5b61db2412f4e7cce8276926a0aef7c6c2987` [fix(frontend): handle subqueries in DISTINCT ON without hashing them (#28591)](https://github.com/risingwavelabs/risingwave/pull/28591)
+- `83136b4699f3edadc60d395d6472a7fb02d1219b` [fix(meta): index user privileges for cascading deletes (#28210)](https://github.com/risingwavelabs/risingwave/pull/28210)
+- `f9aa44ae86f7f0818965a48d80cbee5022b3682e` [fix(dynamodb): bound sink requests with configurable AWS SDK timeouts (#28577)](https://github.com/risingwavelabs/risingwave/pull/28577)
 
 ## nightly-20261227
 [compare changes with previous nightly build](https://github.com/risingwavelabs/risingwave/compare/397d48bdcbb1646162f45c6a860f8a371a081e3e...1eab1415d391f660ab28c83ff3ef045fb689ff0a)
