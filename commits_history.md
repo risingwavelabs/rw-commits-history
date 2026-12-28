@@ -1,6 +1,7 @@
 # Nightly builds
 <details><summary>list of all night builds</summary>
 
+- `20261228` `d9e5b61db2412f4e7cce8276926a0aef7c6c2987`
 - `20261227` `1eab1415d391f660ab28c83ff3ef045fb689ff0a`
 - `20261225` `397d48bdcbb1646162f45c6a860f8a371a081e3e`
 - `20261224` `df6932570d427d026ac12f8b4ec7e06385234c7a`
@@ -371,6 +372,10 @@
 > A release's SHA is the first commit's SHA listed in its section.
 
 ## Unreleased
+- `39691a1910ef86abf4052222c8a9d0d45c681988` [refactor: add `yield_from!` to `#[try_stream]` (#28568)](https://github.com/risingwavelabs/risingwave/pull/28568)
+
+## nightly-20261228
+[compare changes with previous nightly build](https://github.com/risingwavelabs/risingwave/compare/1eab1415d391f660ab28c83ff3ef045fb689ff0a...d9e5b61db2412f4e7cce8276926a0aef7c6c2987)
 - `d9e5b61db2412f4e7cce8276926a0aef7c6c2987` [fix(frontend): handle subqueries in DISTINCT ON without hashing them (#28591)](https://github.com/risingwavelabs/risingwave/pull/28591)
 - `83136b4699f3edadc60d395d6472a7fb02d1219b` [fix(meta): index user privileges for cascading deletes (#28210)](https://github.com/risingwavelabs/risingwave/pull/28210)
 - `f9aa44ae86f7f0818965a48d80cbee5022b3682e` [fix(dynamodb): bound sink requests with configurable AWS SDK timeouts (#28577)](https://github.com/risingwavelabs/risingwave/pull/28577)
