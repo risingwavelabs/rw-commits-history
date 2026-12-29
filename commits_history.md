@@ -1,6 +1,7 @@
 # Nightly builds
 <details><summary>list of all night builds</summary>
 
+- `20261229` `81299456436e724a444ebf20a5b65b64817360ec`
 - `20261228` `d9e5b61db2412f4e7cce8276926a0aef7c6c2987`
 - `20261227` `1eab1415d391f660ab28c83ff3ef045fb689ff0a`
 - `20261225` `397d48bdcbb1646162f45c6a860f8a371a081e3e`
@@ -372,6 +373,9 @@
 > A release's SHA is the first commit's SHA listed in its section.
 
 ## Unreleased
+
+## nightly-20261229
+[compare changes with previous nightly build](https://github.com/risingwavelabs/risingwave/compare/d9e5b61db2412f4e7cce8276926a0aef7c6c2987...81299456436e724a444ebf20a5b65b64817360ec)
 - `81299456436e724a444ebf20a5b65b64817360ec` [chore(deps): bump firestore from 0.58.0 to 0.69.0 (#28600)](https://github.com/risingwavelabs/risingwave/pull/28600)
 - `64dfb6654048b4bdd31f9b9764cc25fa6fbb7e95` [perf(optimizer): choose the index of a lookup join by what a lookup reads (#28536)](https://github.com/risingwavelabs/risingwave/pull/28536)
 - `90e72e162ea06c54def1a46e214e4ad8881b326b` [fix(optimizer): don't read an index at a time before it was built (#28535)](https://github.com/risingwavelabs/risingwave/pull/28535)
