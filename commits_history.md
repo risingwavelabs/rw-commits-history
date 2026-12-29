@@ -372,6 +372,9 @@
 > A release's SHA is the first commit's SHA listed in its section.
 
 ## Unreleased
+- `81299456436e724a444ebf20a5b65b64817360ec` [chore(deps): bump firestore from 0.58.0 to 0.69.0 (#28600)](https://github.com/risingwavelabs/risingwave/pull/28600)
+- `64dfb6654048b4bdd31f9b9764cc25fa6fbb7e95` [perf(optimizer): choose the index of a lookup join by what a lookup reads (#28536)](https://github.com/risingwavelabs/risingwave/pull/28536)
+- `90e72e162ea06c54def1a46e214e4ad8881b326b` [fix(optimizer): don't read an index at a time before it was built (#28535)](https://github.com/risingwavelabs/risingwave/pull/28535)
 - `39691a1910ef86abf4052222c8a9d0d45c681988` [refactor: add `yield_from!` to `#[try_stream]` (#28568)](https://github.com/risingwavelabs/risingwave/pull/28568)
 
 ## nightly-20261228
