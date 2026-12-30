@@ -1,6 +1,7 @@
 # Nightly builds
 <details><summary>list of all night builds</summary>
 
+- `20261230` `535c0ef67af504451ddfac8ca905bc5094303fc4`
 - `20261229` `81299456436e724a444ebf20a5b65b64817360ec`
 - `20261228` `d9e5b61db2412f4e7cce8276926a0aef7c6c2987`
 - `20261227` `1eab1415d391f660ab28c83ff3ef045fb689ff0a`
@@ -373,6 +374,10 @@
 > A release's SHA is the first commit's SHA listed in its section.
 
 ## Unreleased
+- `63cf319a85129bec7b9e79a7b5acce2393498280` [fix(storage): take created_at of streaming SSTs before the upload starts (#28618)](https://github.com/risingwavelabs/risingwave/pull/28618)
+
+## nightly-20261230
+[compare changes with previous nightly build](https://github.com/risingwavelabs/risingwave/compare/81299456436e724a444ebf20a5b65b64817360ec...535c0ef67af504451ddfac8ca905bc5094303fc4)
 - `535c0ef67af504451ddfac8ca905bc5094303fc4` [fix(mongodb-cdc): support composite namespace keys (#27342)](https://github.com/risingwavelabs/risingwave/pull/27342)
 - `e410e9d44bbaf2992d6ff9b27b818f0df05d7c35` [ci: keep CDC source test logs under the size limit with a cluster restart (#28628)](https://github.com/risingwavelabs/risingwave/pull/28628)
 - `b09aea632ee2c6b7964f49a15b335c8f428ddf1e` [fix(cdc): enforce catalog name casing on shared MySQL and MariaDB sources (#28620)](https://github.com/risingwavelabs/risingwave/pull/28620)
