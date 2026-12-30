@@ -373,6 +373,14 @@
 > A release's SHA is the first commit's SHA listed in its section.
 
 ## Unreleased
+- `535c0ef67af504451ddfac8ca905bc5094303fc4` [fix(mongodb-cdc): support composite namespace keys (#27342)](https://github.com/risingwavelabs/risingwave/pull/27342)
+- `e410e9d44bbaf2992d6ff9b27b818f0df05d7c35` [ci: keep CDC source test logs under the size limit with a cluster restart (#28628)](https://github.com/risingwavelabs/risingwave/pull/28628)
+- `b09aea632ee2c6b7964f49a15b335c8f428ddf1e` [fix(cdc): enforce catalog name casing on shared MySQL and MariaDB sources (#28620)](https://github.com/risingwavelabs/risingwave/pull/28620)
+- `7c2ced7342f37971a4167852f67e173ac09d7e04` [fix(sqlparser): keep wildcard and watermark in formatted `CREATE TABLE` (#28572)](https://github.com/risingwavelabs/risingwave/pull/28572)
+- `7d72b57a8f0c0ecbc1ea18d5568e288ee2a65f8f` [fix(cdc): prevent overlapping Debezium engines during source reader replacement (#28541)](https://github.com/risingwavelabs/risingwave/pull/28541)
+- `e068422a2aca17abd5ca6a59b28cc11bc43a5e81` [ci: shorten the CDC source test by making Oracle an opt-in step (#28565)](https://github.com/risingwavelabs/risingwave/pull/28565)
+- `1210dee2badb1c38afe4be15ac6d8d72b5bcf3b6` [feat(source): load `schema.location` from `gs://` with `gcs.credential` (#28543)](https://github.com/risingwavelabs/risingwave/pull/28543)
+- `47a3d6fe88f941da28aa9c073424882a4d9ddf7e` [feat(streaming): support adaptive backfill parallelism at job creation (#28557)](https://github.com/risingwavelabs/risingwave/pull/28557)
 
 ## nightly-20261229
 [compare changes with previous nightly build](https://github.com/risingwavelabs/risingwave/compare/d9e5b61db2412f4e7cce8276926a0aef7c6c2987...81299456436e724a444ebf20a5b65b64817360ec)
