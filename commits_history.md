@@ -374,6 +374,11 @@
 > A release's SHA is the first commit's SHA listed in its section.
 
 ## Unreleased
+- `1604e1672b4a19ee15a824eab6ed4fab49654a17` [fix(iceberg): scale the scan size together with the rows for a limit (#28649)](https://github.com/risingwavelabs/risingwave/pull/28649)
+- `727df2991dda9113efe034f79f01f15e08fa6f70` [fix(iceberg): use the reader's row positions to apply V2 position deletes (#28626)](https://github.com/risingwavelabs/risingwave/pull/28626)
+- `f0d05698f86ac6dc2d936db6b06711ea98bba1fd` [fix(source): avoid double-encoding special characters in s3 or gs url (#28631)](https://github.com/risingwavelabs/risingwave/pull/28631)
+- `4283a7b5104d5b318a3851f7315be592c80f4973` [fix(iceberg): do not report exact scan statistics when the reader drops rows (#28629)](https://github.com/risingwavelabs/risingwave/pull/28629)
+- `acf80b1f0cde368e95299c3348180132856788a2` [ci: make preload-memory tests opt-in on pull requests (#28627)](https://github.com/risingwavelabs/risingwave/pull/28627)
 - `63cf319a85129bec7b9e79a7b5acce2393498280` [fix(storage): take created_at of streaming SSTs before the upload starts (#28618)](https://github.com/risingwavelabs/risingwave/pull/28618)
 
 ## nightly-20261230
