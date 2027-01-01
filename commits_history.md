@@ -1,6 +1,7 @@
 # Nightly builds
 <details><summary>list of all night builds</summary>
 
+- `20270101` `412bd795f57d1afd97772698b1473954c575a2d5`
 - `20261231` `1604e1672b4a19ee15a824eab6ed4fab49654a17`
 - `20261230` `535c0ef67af504451ddfac8ca905bc5094303fc4`
 - `20261229` `81299456436e724a444ebf20a5b65b64817360ec`
@@ -375,6 +376,9 @@
 > A release's SHA is the first commit's SHA listed in its section.
 
 ## Unreleased
+
+## nightly-20270101
+[compare changes with previous nightly build](https://github.com/risingwavelabs/risingwave/compare/1604e1672b4a19ee15a824eab6ed4fab49654a17...412bd795f57d1afd97772698b1473954c575a2d5)
 - `412bd795f57d1afd97772698b1473954c575a2d5` [test(sqlsmith): cover incremental changes and NULLs with reproducible seeds (#28624)](https://github.com/risingwavelabs/risingwave/pull/28624)
 - `7dcc744c691edb1772e57f81296de6ee99423737` [fix(ci): report sqlsmith differential test failures and repair weekly snapshots (#28623)](https://github.com/risingwavelabs/risingwave/pull/28623)
 
